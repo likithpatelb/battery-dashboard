@@ -1,0 +1,22 @@
+Megamp Battery Warranty Claims Dashboard — Project Notes
+=========================================================
+
+1. What I Would Add With More Time
+----------------------------------
+- Persistence & Audit Trail:
+  - Replace the in-memory seed array with a REST API + PostgreSQL/SQLite backend (or localStorage as an intermediate offline fallback).
+  - Record an immutable status-change history log (who moved each claim, timestamp, and inspection notes / rejection reason).
+- Claim Details & Inspection Workflow:
+  - Slide-over detail drawer when clicking a Claim # showing battery purchase date, warranty expiry check, dealer/service center info, voltage/SOH test readings, and photo attachments of damaged cells.
+  - Optional confirmation or required "reason" dropdown when clicking Reject (e.g., Physical Damage, Water Ingress, Out of Warranty, Tampered Seal).
+- Queue Productivity Features:
+  - Column sorting (by Claim Date, City, Model, or Status) and pagination/virtual scrolling for large claim volumes.
+  - Export filtered claims view to CSV for weekly ops reporting.
+  - Undo toast (e.g., 5-second "Undo" banner) for accidental Approve/Reject clicks.
+  - Automated Playwright end-to-end visual + viewport tests across desktop (1440px) and mobile (375px) breakpoints.
+
+2. AI Tools Used
+----------------
+- Google Antigravity (Gemini 4 Hydrogen):
+  - Used to draft the Part 1 UI/UX design specification (layout, muted navy/orange palette, status workflow, responsive strategy).
+  - Used to generate the standalone index.html implementation, run Node-based QA checks, identify/fix edge-case bugs, and draft the backend proposal and project notes.
