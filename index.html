@@ -142,11 +142,47 @@
       font-weight: 400;
     }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .header-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .header-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--text-on-dark);
+      background-color: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      white-space: nowrap;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .header-link:hover {
+      background-color: rgba(200, 106, 50, 0.2);
+      border-color: var(--accent-orange);
+    }
+
     .header-meta {
       font-size: 12px;
       color: var(--text-on-dark-muted);
-      background-color: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
       padding: 6px 12px;
       border-radius: 9999px;
       white-space: nowrap;
@@ -634,6 +670,12 @@
     @media (max-width: 768px) {
       .header-inner {
         padding: 14px 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .header-actions {
+        width: 100%;
       }
 
       .header-meta {
@@ -789,7 +831,23 @@
           <p class="brand-subtitle">Battery Warranty Claims Operations</p>
         </div>
       </div>
-      <div class="header-meta tabular-nums" id="headerQueueBadge">In-Memory Queue • 15 Claims</div>
+      <div class="header-actions">
+        <nav class="header-links" aria-label="Project documents">
+          <a
+            class="header-link"
+            href="Megamp_Part2_Backend_Proposal_1page.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Backend Proposal (PDF) &#8599;</a>
+          <a
+            class="header-link"
+            href="notes.txt"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Project Notes &#8599;</a>
+        </nav>
+        <div class="header-meta tabular-nums" id="headerQueueBadge">In-Memory Queue • 15 Claims</div>
+      </div>
     </div>
   </header>
 
